@@ -1,11 +1,11 @@
 {
   "manifestVersion": 2,
-  "id": "panda-syntax-theme",
-  "name": "Panda Syntax",
-  "version": "1.0.0",
-  "description": "Panda Syntax color theme and terminal palette for Orca, ported from VS Code Panda Syntax.",
+  "id": "panda-theme",
+  "name": "Panda",
+  "version": "1.0.1",
+  "description": "Panda dark color theme and terminal palette for Orca.",
   "license": "MIT",
-  "repository": "https://github.com/pablospe/orca-panda-syntax-theme",
+  "repository": "https://github.com/pablospe/orca-panda-theme",
   "engines": {
     "orca": ">=1.4.246"
   },
@@ -13,16 +13,16 @@
   "contributes": {
     "themes": [
       {
-        "id": "panda-syntax",
-        "title": "Panda Syntax",
-        "path": "themes/panda-syntax.json"
+        "id": "panda",
+        "title": "Panda",
+        "path": "themes/panda.json"
       }
     ],
     "terminalThemes": [
       {
-        "id": "panda-syntax",
-        "title": "Panda Syntax",
-        "path": "terminal/panda-syntax.json"
+        "id": "panda",
+        "title": "Panda",
+        "path": "terminal/panda.json"
       }
     ]
   }
